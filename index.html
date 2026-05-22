@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Visibility Audit | Gentle Dental Care, St Andrews</title>
+<meta name="description" content="An independent search and AI-answer-engine audit of Gentle Dental Care, St Andrews. Prepared by AG Consulting.">
+<style>
+  :root{
+    --ink:#16202b;
+    --ink-soft:#3f4d5c;
+    --line:#e2e7ec;
+    --bg:#f6f8fa;
+    --card:#ffffff;
+    --accent:#1f6f54;
+    --accent-soft:#e8f3ee;
+    --warn:#b4541f;
+    --warn-soft:#fbeee5;
+    --shadow:0 1px 2px rgba(22,32,43,.06),0 8px 24px rgba(22,32,43,.06);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 22px;}
+  header.top{
+    background:var(--ink);
+    color:#fff;
+    padding:14px 0;
+    font-size:14px;
+  }
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+  .brand{font-weight:700;letter-spacing:.02em;}
+  .brand span{color:#7fc9ab;}
+  .top a{color:#cfe6dc;text-decoration:none;}
+  .hero{padding:54px 0 38px;border-bottom:1px solid var(--line);background:var(--card);}
+  .eyebrow{
+    display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--accent);background:var(--accent-soft);
+    padding:6px 12px;border-radius:999px;margin-bottom:18px;
+  }
+  h1{font-size:34px;line-height:1.18;font-weight:800;letter-spacing:-.01em;margin-bottom:14px;}
+  .sub{font-size:18px;color:var(--ink-soft);max-width:620px;}
+  .meta-row{
+    margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 26px;
+    font-size:13px;color:var(--ink-soft);
+  }
+  .meta-row b{color:var(--ink);font-weight:600;}
+  section{padding:40px 0;border-bottom:1px solid var(--line);}
+  section.alt{background:var(--card);}
+  h2{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;}
+  h3{font-size:24px;font-weight:800;letter-spacing:-.01em;margin-bottom:16px;line-height:1.25;}
+  p{margin-bottom:14px;color:var(--ink-soft);}
+  p strong{color:var(--ink);}
+  .bombshell{
+    background:var(--warn-soft);
+    border:1px solid #f0d6c4;
+    border-left:4px solid var(--warn);
+    border-radius:12px;
+    padding:26px 28px;
+    box-shadow:var(--shadow);
+  }
+  .bombshell .tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--warn);margin-bottom:10px;display:block;}
+  .bombshell p:last-child{margin-bottom:0;}
+  .serp{
+    margin:22px 0 4px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);box-shadow:var(--shadow);
+  }
+  .serp table{width:100%;border-collapse:collapse;font-size:14.5px;}
+  .serp th,.serp td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top;}
+  .serp th{background:#f0f3f5;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:700;}
+  .serp tr:last-child td{border-bottom:none;}
+  .serp td:first-child{font-weight:600;color:var(--ink);white-space:nowrap;}
+  .pill{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;}
+  .pill.ok{background:var(--accent-soft);color:var(--accent);}
+  .pill.gap{background:var(--warn-soft);color:var(--warn);}
+  .finding{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:24px 26px;margin-bottom:18px;box-shadow:var(--shadow);
+  }
+  .finding .num{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;}
+  .finding h4{font-size:19px;font-weight:800;margin:6px 0 14px;line-height:1.3;}
+  .finding dl{margin:0;}
+  .finding dt{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin-top:12px;}
+  .finding dt:first-child{margin-top:0;}
+  .finding dd{margin:3px 0 0;color:var(--ink-soft);}
+  .finding dd strong{color:var(--ink);}
+  ol.road{counter-reset:step;list-style:none;margin:6px 0 0;}
+  ol.road li{
+    position:relative;padding:16px 18px 16px 58px;margin-bottom:12px;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  }
+  ol.road li::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;left:16px;top:16px;width:28px;height:28px;border-radius:50%;
+    background:var(--accent);color:#fff;font-weight:700;font-size:14px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  ol.road li b{display:block;color:var(--ink);margin-bottom:2px;}
+  ol.road li span{font-size:14px;color:var(--ink-soft);}
+  .horizon{font-size:12px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;}
+  .cta{
+    background:var(--ink);color:#fff;border-radius:16px;padding:38px 34px;text-align:center;
+  }
+  .cta h3{color:#fff;margin-bottom:10px;}
+  .cta p{color:#c7d2dc;max-width:520px;margin:0 auto 22px;}
+  .btn{
+    display:inline-block;background:var(--accent);color:#fff;font-weight:700;
+    padding:15px 30px;border-radius:10px;text-decoration:none;font-size:16px;
+    transition:background .15s ease;
+  }
+  .btn:hover{background:#1a5e47;}
+  .btn.ghost{background:transparent;border:1px solid #46596a;margin-left:10px;}
+  .btn.ghost:hover{background:#22303d;}
+  footer{padding:30px 0 50px;font-size:13px;color:var(--ink-soft);text-align:center;}
+  footer .brand{color:var(--ink);}
+  .note{font-size:12.5px;color:var(--ink-soft);font-style:italic;margin-top:18px;}
+  @media(max-width:600px){
+    h1{font-size:27px;}
+    h3{font-size:21px;}
+    .serp{overflow-x:auto;}
+    .cta .btn.ghost{margin-left:0;margin-top:12px;}
+    .hero{padding:40px 0 30px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">AG<span>·</span>Consulting</div>
+    <div>Search &amp; AI Visibility Audit</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Independent audit</span>
+    <h1>Gentle Dental Care is the independent practice St Andrews trusts. Search engines and AI assistants barely know it exists.</h1>
+    <p class="sub">A review of how Gentle Dental Care appears in Google and in AI answer engines for the searches your future patients actually type, with the gaps that send those searches elsewhere.</p>
+    <div class="meta-row">
+      <span><b>Prepared for:</b> Dr Chris Pritchard</span>
+      <span><b>Practice:</b> 85 South Street, St Andrews, KY16 9QW</span>
+      <span><b>By:</b> AG Consulting</span>
+      <span><b>Method:</b> Live site review + Google search checks</span>
+    </div>
+  </div>
+</div>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>The headline</h2>
+    <div class="bombshell">
+      <span class="tag">What the audit found</span>
+      <h3 style="margin-bottom:14px;">Your positioning is sharp. Your visibility is not.</h3>
+      <p>Gentle Dental Care holds a position most practices would pay for: the independent, owner-led private practice in St Andrews, with Dr Pritchard at the helm since 2010 and a BDA Good Practice standing behind it. That story is genuinely strong.</p>
+      <p>The problem is that almost none of it reaches the people searching. When prospective patients in St Andrews and Fife look for a cosmetic dentist, Invisalign, or implant treatment, the searches are increasingly captured by competitors and out-of-area listings, while the AI assistants people now ask for recommendations have very little structured information about your practice to draw on.</p>
+      <p><strong>The independent story is the asset. Right now it is sitting behind a website that search engines and AI tools cannot read clearly.</strong></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The evidence</h2>
+    <h3>Where you show up, and where you do not</h3>
+    <p>These are live Google search results checked at the time of this audit. They show a practice that ranks well for its own name and core terms, but loses ground on the high-value treatment searches.</p>
+    <div class="serp">
+      <table>
+        <thead>
+          <tr><th>Search checked</th><th>Result</th><th>What it means</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>"private dentist St Andrews Fife"</td>
+            <td><span class="pill ok">Present</span></td>
+            <td>Your homepage appears at the top. Brand and core positioning are landing.</td>
+          </tr>
+          <tr>
+            <td>"dental implants Fife"</td>
+            <td><span class="pill ok">Present</span></td>
+            <td>An implants page surfaces, though crowded by directory listings quoting other clinics.</td>
+          </tr>
+          <tr>
+            <td>"cosmetic dentist St Andrews"</td>
+            <td><span class="pill gap">Weak</span></td>
+            <td>A deep sub-page appears below other practices and US/Australian "St Andrews" listings. No clear lead position.</td>
+          </tr>
+          <tr>
+            <td>"Invisalign St Andrews"</td>
+            <td><span class="pill gap">Missing</span></td>
+            <td>Smile Dental Clinic and out-of-area practices take the visible results. Gentle Dental Care does not appear.</td>
+          </tr>
+          <tr>
+            <td>"Chris Pritchard dentist"</td>
+            <td><span class="pill gap">Thin</span></td>
+            <td>Returns your own pages, but no authority signals tying the practice's reputation back to the searches that matter.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Checks run on Google search results. The pattern is consistent: brand and general terms are covered; the specific, high-intent treatment searches are open to competitors.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>The findings</h2>
+    <h3>Four things holding the practice back online</h3>
+
+    <div class="finding">
+      <span class="num">Finding 01</span>
+      <h4>No structured data for search engines or AI assistants</h4>
+      <dl>
+        <dt>What it is</dt>
+        <dd>The website has no JSON-LD schema markup. There is no Dentist, LocalBusiness, or Organization data describing the practice in a format machines read. This was confirmed on the live site.</dd>
+        <dt>Why it costs you</dt>
+        <dd>Schema is how Google confirms your address, opening hours, services, and identity, and how AI assistants such as ChatGPT and Google's AI answers decide which practice to name when someone asks "who is a good private dentist in St Andrews". Without it, the assistant has to guess, and it tends to name whoever published the clearest data.</dd>
+        <dt>The fix</dt>
+        <dd><strong>Add Dentist and LocalBusiness schema</strong> covering the practice, Dr Pritchard, location, services, and membership plans, so both Google and AI engines can read the practice accurately.</dd>
+      </dl>
+    </div>
+
+    <div class="finding">
+      <span class="num">Finding 02</span>
+      <h4>Missing meta description and social preview tags</h4>
+      <dl>
+        <dt>What it is</dt>
+        <dd>The homepage has no meta description and no Open Graph tags. The page title carries weight, but there is no controlled summary line for Google to display, and no preview card when the site is shared on Facebook or messaging apps.</dd>
+        <dt>Why it costs you</dt>
+        <dd>The meta description is the sentence under your Google listing that decides whether someone clicks you or a competitor. Leaving it blank hands that decision to whatever text Google scrapes. Missing social tags mean every shared link looks bare, which matters for a practice that runs a Facebook page.</dd>
+        <dt>The fix</dt>
+        <dd><strong>Write a focused meta description for every key page</strong> and add Open Graph tags so shared links show a clean title, summary, and image.</dd>
+      </dl>
+    </div>
+
+    <div class="finding">
+      <span class="num">Finding 03</span>
+      <h4>No patient reviews on the site itself</h4>
+      <dl>
+        <dt>What it is</dt>
+        <dd>The website carries the practice's own care statement but shows no patient testimonials or review content. Real reviews already exist on third-party directories and your Facebook page, yet none of that social proof is surfaced on the pages where decisions are made.</dd>
+        <dt>Why it costs you</dt>
+        <dd>For a private, membership-based practice, trust is the deciding factor before a patient picks up the phone. Reviews on the page also feed the review signals Google and AI engines weigh when ranking and recommending local practices. Off-site reviews you do not surface are reputation you have already earned but are not using.</dd>
+        <dt>The fix</dt>
+        <dd><strong>Surface genuine patient reviews on the site</strong> and connect them to review schema, so the trust you have built becomes visible to both patients and search engines.</dd>
+      </dl>
+    </div>
+
+    <div class="finding">
+      <span class="num">Finding 04</span>
+      <h4>The independent story is underused on key treatment pages</h4>
+      <dl>
+        <dt>What it is</dt>
+        <dd>"Only independent dental practice in St Andrews", Dr Pritchard's Dundee training and Dawson Academy study, and the BDA Good Practice standing are the practice's strongest differentiators. They live mainly on the team and about pages, not woven into the treatment pages that compete for cosmetic, Invisalign, and implant searches.</dd>
+        <dt>Why it costs you</dt>
+        <dd>On those treatment searches you are competing with corporate and multi-site practices. Thin treatment pages that read like everyone else's give Google and AI engines no reason to favour you. The independence and the named, long-tenured dentist are exactly the signals that should set those pages apart.</dd>
+        <dt>The fix</dt>
+        <dd><strong>Rebuild the priority treatment pages</strong> around the independent, Pritchard-led story with depth specific to each treatment, so the positioning works where the searches happen.</dd>
+      </dl>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The roadmap</h2>
+    <h3>Where I would start, in order</h3>
+    <ol class="road">
+      <li>
+        <b>Add schema markup across the site</b>
+        <span class="horizon">Week 1 to 2</span>
+        <span>Dentist, LocalBusiness, and review schema so Google and AI assistants can read the practice accurately. Highest leverage, fastest to ship.</span>
+      </li>
+      <li>
+        <b>Fix meta descriptions and social tags</b>
+        <span class="horizon">Week 1 to 2</span>
+        <span>Controlled summary lines on every key page and clean preview cards for shared links.</span>
+      </li>
+      <li>
+        <b>Surface patient reviews on site</b>
+        <span class="horizon">Week 2 to 4</span>
+        <span>Bring earned third-party reviews onto the pages where patients decide, tied to review schema.</span>
+      </li>
+      <li>
+        <b>Rebuild priority treatment pages</b>
+        <span class="horizon">Week 3 to 6</span>
+        <span>Cosmetic, Invisalign, and implants pages rebuilt around the independent, Pritchard-led story to compete on the high-intent searches.</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="cta">
+      <h3>I have built a concept page so you can see it, not just read about it</h3>
+      <p>Rather than describe the fix, I put together a working concept of how the practice could present itself online. Take a look, then let's talk through the roadmap.</p>
+      <a class="btn" href="https://andrei170.github.io/gentle-dental-care-landing/" target="_blank" rel="noopener">View the concept page</a>
+      <a class="btn ghost" href="https://standrewsdentist.co.uk/" target="_blank" rel="noopener">Your current site</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Prepared independently by <span class="brand">AG Consulting</span> for Gentle Dental Care, St Andrews.</p>
+    <p>Findings based on a live review of standrewsdentist.co.uk and current Google search results. No affiliation implied.</p>
+  </div>
+</footer>
+
+</body>
+</html>
